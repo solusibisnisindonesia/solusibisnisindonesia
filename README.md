@@ -9,7 +9,7 @@ Menghubungkan penelitian, teknologi, dan inovasi untuk menghasilkan solusi digit
 ### 🚀 Proyek & Pengembangan
 
 - **[Solusi Bisnis Indonesia](https://solusibisnis.com)** — Edukasi dan pengembangan solusi AI, teknologi, serta bisnis digital.
-- **[Rekan Kantor](https://github.com/solusibisnisindonesia/rekan-kantor)** — Prototipe ruang kerja berbasis agen AI dan otomasi.
+- **[Rekan Kantor](https://github.com/solusibisnisindonesia/rekan-kantor)** — Aplikasi gratis (lisensi MIT) untuk UMKM: menyusun naskah promosi WhatsApp, Instagram, dan deskripsi produk dari informasi usaha sendiri. Berjalan di komputer pengguna, tanpa akun.
 - **Solusi Bisnis UMKM** — Pengembangan sistem manajemen usaha berbasis web.
 
 ### 💻 Fokus Teknologi
